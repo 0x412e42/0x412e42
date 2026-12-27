@@ -6,7 +6,7 @@ _I believe there are no bad solutions, only expensive or misaligned ones. Every 
 
 - 10+ years designing and operating high-load platforms, with end-to-end ownership and a product focus
 - Shipped: a social network platform for investors (~10M MAU), trading platforms, banking identity systems
-- Architecture: Distributed Systems, Event-Driven, CQRS, DDD
+- Architecture: Distributed Systems, Event-Driven, CQRS, DDD, TCC, 2PC, BFF, ABAC, ReBAC
 - Currently exploring: LLM inference internals
 
 <p align="left">
